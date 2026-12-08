@@ -119,12 +119,12 @@ before-all::
 	$(PRINT_FORMAT_BLUE) "uYou rebranded to 3.0.5 (Unofficial Build)";
 
 before-package::
-	@bash tools/stage-ffmpeg.sh "$(THEOS_PROJECT_DIR)/Bundles"
+	@bash Tools/stage-ffmpeg.sh "$(THEOS_PROJECT_DIR)/Bundles"
 
 else
 before-package::
 	@mkdir -p $(THEOS_STAGING_DIR)/Library/Application\ Support; cp -r Localizations/uYouPlus.bundle $(THEOS_STAGING_DIR)/Library/Application\ Support/
 endif
 after-stage::
-	@bash tools/stage-ffmpeg.sh "$(THEOS_STAGING_DIR)"
+	@bash Tools/stage-ffmpeg.sh "$(THEOS_STAGING_DIR)"
 
